@@ -1,14 +1,131 @@
-<html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Richa's World ❤️</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background: linear-gradient(135deg, #ff9a9e, #fad0c4, #d8b4fe);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    overflow: hidden;
+    padding: 20px;
+}
+
+.card {
+    background: rgba(255,255,255,0.85);
+    padding: 45px 30px;
+    border-radius: 30px;
+    max-width: 500px;
+    width: 100%;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.15);
+    animation: appear 1.2s ease;
+}
+
+.heart {
+    font-size: 65px;
+    animation: beat 1s infinite;
+}
+
+h1 {
+    color: #d63384;
+    font-size: 38px;
+    margin: 20px 0;
+}
+
+h2 {
+    color: #8e44ad;
+    margin-bottom: 15px;
+}
+
+p {
+    color: #555;
+    font-size: 18px;
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+button {
+    background: linear-gradient(45deg, #ff4b8b, #a855f7);
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    border-radius: 30px;
+    font-size: 17px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.1);
+}
+
+footer {
+    margin-top: 30px;
+    color: #888;
+    font-size: 13px;
+}
+
+@keyframes beat {
+    50% { transform: scale(1.2); }
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+</style>
+</head>
+
 <body>
-<h1>Hello,mai Richa hu!</h1>
-<p>ye meri pehli webside hai.</p>
 
+<div class="card">
 
+    <div class="heart">💖</div>
 
+    <h1>Hello, I'm Richa!</h1>
 
-  
+    <h2>Welcome to My World ✨</h2>
+
+    <p>
+        This is my first website.
+        I am learning coding and creating
+        something beautiful with HTML and CSS.
+    </p>
+
+    <button onclick="showMessage()">
+        Click Me ❤️
+    </button>
+
+    <footer>
+        Made with Love by Richa © 2026
+    </footer>
+
+</div>
+
+<script>
+function showMessage() {
+    alert("Thank you for visiting my website! 💖 Keep Smiling!");
+}
+</script>
+
 </body>
-
-
-  
 </html>
